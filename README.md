@@ -190,14 +190,4 @@ code .
 - **Browser Support**: 5 major browsers
 - **File Size**: ~200KB (uncompressed)
 
----
-
-<div align="center">
-  
-**Made with ❤️ using **</>****
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/dipranjal)
-
-</div>
-
 **Happy Tasking! 🚀**
