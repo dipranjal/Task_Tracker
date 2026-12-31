@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Demo User",
+      "email": "demo@taskflow.com",
+      "password": "$2b$10$yHyX44Oi7BdJwk0kbPiQZOnVcw/dPjQAP4O8I3yLfmik.gm2WxS0i",
+      "createdAt": "2025-12-31T09:03:59.237Z"
+    },
+    {
+      "id": 1767171905264,
+      "name": "ayushi",
+      "email": "ayushi@gmail.com",
+      "password": "$2b$10$EnsAlFUVsqH9VrKnjVLnB.G5hbE5vSMT/XyIPMvF61K/hzXi1NhgG",
+      "createdAt": "2025-12-31T09:05:05.264Z"
+    }
+  ]
+}
